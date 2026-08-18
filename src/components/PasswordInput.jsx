@@ -23,6 +23,9 @@ function PasswordInput() {
             <span className="inline-block rounded-full border border-[#777064] px-4 py-2 text-[10px] font-bold tracking-[3px] text-[#cfc3aa]">
               PRACTICAL 05
             </span>
+            {/* <span className="inline-block rounded-full border border-[#777064] px-4 py-2 text-[10px] font-bold tracking-[3px] text-[#cfc3aa]">
+              PRACTICAL 05
+            </span> */}
 
             <h1 className="mt-8 text-4xl font-bold leading-tight">
               Show
